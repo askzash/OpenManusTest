@@ -8,6 +8,9 @@ data/
 # Workspace
 workspace/
 
+# Configuration
+config/config.toml
+
 ### Python ###
 # Byte-compiled / optimized / DLL files
 __pycache__/
